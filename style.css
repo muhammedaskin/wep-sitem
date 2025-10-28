@@ -1,0 +1,126 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #0d1117; 
+  color: #fff;
+  line-height: 1.6;
+}
+
+
+header {
+  text-align: center;
+  padding: 80px 20px 40px 20px;
+  background: linear-gradient(180deg, #111827, #0d1117);
+  position: relative;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.glow {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 0 10px #ff4b2b, 0 0 20px #ff416c, 0 0 40px #ff4b2b;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-top: 10px;
+  font-weight: 400;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav ul li a:hover {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  box-shadow: 0 0 15px #ff416c;
+  transform: translateY(-3px);
+}
+
+.section {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.section:hover {
+  box-shadow: 0 0 25px #ff416c;
+}
+
+.section h2 {
+  color: #ff4b2b;
+  font-size: 2rem;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px #ff4b2b;
+}
+
+.section p {
+  color: #ddd;
+  font-size: 1rem;
+}
+
+
+.social-links {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.social-links li {
+  margin-bottom: 10px;
+}
+
+.social-links a {
+  color: #ff4b2b;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #ff416c;
+}
+
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #111827;
+  color: #888;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+footer p {
+  margin: 0;
+}
